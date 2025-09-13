@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+li {
+  background-color: #ccc; /* default gray */
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Tick icon hidden by default */
+.tick {
+  display: none;
+  color: green;
+  font-weight: bold;
+}
+
+/* Completed state */
+.completed {
+  background-color: #8fbc8f; /* green shade */
+  color: white;
+}
+
+.completed .tick {
+  display: inline;
+}
