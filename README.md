@@ -1,7 +1,41 @@
-# js-dom-async-module
+# Introduction to DOM and Async – Learning Experience  
 
-## Task folder (structure)
-```
+This README documents my learning experience during the **Introduction to DOM and Async** course. The course focused on building a strong foundation in manipulating the Document Object Model (DOM) and handling asynchronous operations in JavaScript.
+
+## What I Learned  
+
+- **DOM Manipulation**  
+  - Selecting, creating, and updating HTML elements with JavaScript.  
+  - Structuring code for clear separation between HTML, CSS, and JS.  
+
+- **Event Handling**  
+  - Attaching events using `onclick` and `addEventListener`.  
+  - Using `.classList.toggle()` to switch between states dynamically.  
+
+- **Styling via JavaScript**  
+  - Changing element colors, visibility, and content dynamically.  
+
+- **Asynchronous JavaScript**  
+  - Understanding callbacks and promises.  
+  - Basics of how async operations work in browsers.  
+
+## Practical Project – Interactive To-Do List  
+
+As part of the course, I built a **Simple Interactive To-Do List**:  
+- Added a heading and list items dynamically.  
+- Used CSS to define default colors and hidden tick icons.  
+- Implemented JavaScript event handling to toggle completed states.  
+- Organized files into separate `index.html`, `style.css`, and `script.js` files following best practices.  
+
+## Skills Gained  
+
+- Clearer understanding of DOM structure and manipulation.  
+- Ability to make static pages interactive using JavaScript.  
+- Improved code organization and maintainability.  
+- Basic grasp of asynchronous programming concepts.  
+
+## Repository Structure  
+
 js-dom-async-module/
   README.md
   tasks/
@@ -23,26 +57,3 @@ The interactive to-do list was implemented to match the instructions provided:
    - When `completed` is added, the item color changes and the tick icon becomes visible.
 6. Toggling between completed and incomplete states is supported (click again to undo).
 7. Keyboard support is included: pressing **Enter** or **Space** while an item is focused will toggle it.
-
-## How to run
-1. Open `tasks/todo-interactive/index.html` in a browser.
-2. Click any list item to mark it completed. Click again to mark it incomplete.
-
-## Git push procedure (no drag-and-drop)
-1. Create a new repository on GitHub named `js-dom-async-module`.
-2. From your project root (the folder that contains `js-dom-async-module`), run:
-```bash
-cd js-dom-async-module
-git init
-git add .
-git commit -m "Initial commit - interactive to-do list"
-git remote add origin https://github.com/YOUR-USERNAME/js-dom-async-module.git
-git branch -M main
-git push -u origin main
-```
-
-> Replace `YOUR-USERNAME` with your GitHub username.
-
-## Notes
-- The required behavior (onClick + `classList.toggle`) was implemented exactly as requested.
-- The folder structure matches the submission format in the assignment screenshot.
